@@ -1,0 +1,22 @@
+[
+  {"Patient_ID":301,"Name":"Arun","Age":32,"Disease":"Fever","Doctor":"Dr. Reddy","City":"Hyderabad"},
+  {"Patient_ID":302,"Name":"Meena","Age":45,"Disease":"Diabetes","Doctor":"Dr. Kumar","City":"Chennai"},
+  {"Patient_ID":303,"Name":"Kiran","Age":28,"Disease":"Fracture","Doctor":"Dr. Sharma","City":"Delhi"},
+  {"Patient_ID":304,"Name":"Suma","Age":52,"Disease":"BP","Doctor":"Dr. Joshi","City":"Mumbai"},
+  {"Patient_ID":305,"Name":"Vikram","Age":36,"Disease":"Migraine","Doctor":"Dr. Rao","City":"Bangalore"},
+  {"Patient_ID":306,"Name":"Priya","Age":22,"Disease":"Flu","Doctor":"Dr. Patel","City":"Pune"},
+  {"Patient_ID":307,"Name":"Rahul","Age":29,"Disease":"Allergy","Doctor":"Dr. Singh","City":"Hyderabad"},
+  {"Patient_ID":308,"Name":"Navya","Age":41,"Disease":"Thyroid","Doctor":"Dr. Mehta","City":"Chennai"},
+  {"Patient_ID":309,"Name":"Teja","Age":34,"Disease":"Asthma","Doctor":"Dr. Roy","City":"Delhi"},
+  {"Patient_ID":310,"Name":"Deepa","Age":27,"Disease":"Skin Infection","Doctor":"Dr. Das","City":"Mumbai"},
+  {"Patient_ID":311,"Name":"Gopi","Age":50,"Disease":"Arthritis","Doctor":"Dr. Jain","City":"Bangalore"},
+  {"Patient_ID":312,"Name":"Lavanya","Age":30,"Disease":"Cold","Doctor":"Dr. Reddy","City":"Pune"},
+  {"Patient_ID":313,"Name":"Jahnavi","Age":24,"Disease":"Stomach Pain","Doctor":"Dr. Rao","City":"Hyderabad"},
+  {"Patient_ID":314,"Name":"Harsha","Age":38,"Disease":"Infection","Doctor":"Dr. Kumar","City":"Mumbai"},
+  {"Patient_ID":315,"Name":"Naveen","Age":46,"Disease":"BP","Doctor":"Dr. Sharma","City":"Delhi"},
+  {"Patient_ID":316,"Name":"Kavya","Age":33,"Disease":"Migraine","Doctor":"Dr. Joshi","City":"Chennai"},
+  {"Patient_ID":317,"Name":"Rohit","Age":26,"Disease":"Fever","Doctor":"Dr. Singh","City":"Pune"},
+  {"Patient_ID":318,"Name":"Monika","Age":40,"Disease":"Thyroid","Doctor":"Dr. Mehta","City":"Bangalore"},
+  {"Patient_ID":319,"Name":"Tarun","Age":31,"Disease":"Fracture","Doctor":"Dr. Roy","City":"Hyderabad"},
+  {"Patient_ID":320,"Name":"Sravya","Age":48,"Disease":"Diabetes","Doctor":"Dr. Patel","City":"Chennai"}
+]
